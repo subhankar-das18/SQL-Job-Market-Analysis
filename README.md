@@ -23,7 +23,7 @@ An SQL project that explores job posting data to find out which roles pay the mo
 
 This project uses SQL to analyze a job postings dataset. It covers loading the data into a database, writing queries from basic to advanced, and turning the results into insights about the job market.
 
-**Goals**
+**Goals**    
 - Practice SQL on a realistic, multi-table dataset
 - Identify top-paying jobs and the skills they require
 - Find the most in-demand skills
