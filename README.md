@@ -54,7 +54,7 @@ This project uses SQL to analyze a job postings dataset. It covers loading the d
 
 ---
 
-## 4. Project Structure
+## 4. Project Structure   
 
 ```
 SQL-Job-Market-Analysis/
