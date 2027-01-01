@@ -115,7 +115,7 @@ Open the queries in `advanced_sql/` and run them against your database.
 
 ---
 
-## 7. Analysis Walkthrough
+## 7. Analysis Walkthrough    
 
 Each query file answers one question. Replace the examples below with your own files.
 
